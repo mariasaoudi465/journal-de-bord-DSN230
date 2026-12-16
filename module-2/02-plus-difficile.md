@@ -13,3 +13,5 @@ J'ai eu la chance de travailler avec une amie qui a étudié en informatique au 
 - Est-ce que je serais capable de construire un circuit et son code seule, sans l'aide de quelqu'un d'autre ?
 - Comment mieux lire et comprendre un code Arduino qui contient plusieurs entrées et sorties ?
 - Jusqu'où, en tant que designer UX, devrais-je maîtriser la partie technique, et à quel moment collaborer avec des personnes en informatique ?
+## Images, vidéos et code
+Les images, vidéos et le code sont joints dans ce dossier.
