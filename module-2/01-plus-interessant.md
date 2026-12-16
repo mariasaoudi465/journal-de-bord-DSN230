@@ -8,3 +8,5 @@ J'ai réalisé qu'en tant que designer, je peux aussi toucher au côté plus tec
 
 ## Ce qui m'a donné envie d'explorer davantage
 Les œuvres présentées en classe m'ont beaucoup marquée, par exemple une installation où des éléments bougeaient grâce à l'eau ou à l'air pompé. Ce ne sont pas des projets utilitaires : ils sont plutôt artistiques, presque futuristes. Ça m'a fait découvrir une autre facette du design. On ne crée pas toujours pour répondre à un besoin ou pour innover. On peut aussi créer pour l'expérience, pour l'art, pour faire ressentir quelque chose.
+## Images, vidéos et code
+Les images, vidéos et le code sont joints dans ce dossier.
