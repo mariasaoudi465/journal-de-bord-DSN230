@@ -1,11 +1,7 @@
-# Module 1 – Cours 3
+# Module 1 – Cours 3 : Veilleuse intelligente (Arduino)
 
 ## Exercice réalisé
-_Décris ici ce que tu as fait pendant ce cours (objectif de l'exercice, matériel utilisé, résultat)._
+Veilleuse intelligente codée en Arduino sur la Circuit Playground. Le capteur de lumière mesure la luminosité de la pièce : plus il fait sombre, plus les DEL orange s'allument (de 0 à 10). Quand il fait presque noir, la carte joue une petite mélodie « bonne nuit » (Do puis Sol), une seule fois.
 
-## Image ou code
-_Téléverse une photo du projet, le fichier de code ou une capture d'écran dans ce dossier, puis remplace la ligne ci-dessous par le nom de ton fichier._
-
-![Photo du projet](image.jpg)
-
-_Si tu n'as plus le code ou d'image, explique pourquoi ici._
+## Images, vidéos et code
+Les images, vidéos et le code sont joints dans ce dossier (voir veilleuse_intelligente.ino).
