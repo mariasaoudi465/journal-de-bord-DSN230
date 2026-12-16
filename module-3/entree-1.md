@@ -12,11 +12,11 @@ Notre premier diagramme suit la logique entrée → traitement → sortie :
 
 On a aussi défini les trois états du cœur : **repos → gonflement → contraction**. Plusieurs questions restaient ouvertes : quel modèle de capteur exact, Circuit Playground ou ESP32, et faut-il un bouton pour démarrer ?
 
-![Diagramme](diagramme.png)
-![Croquis](croquis.png)
-
 ## Notes de processus
 On a rassemblé des recherches et des inspirations sur des cœurs artificiels et sur l'anatomie, puis on a fait un calendrier pour répartir les tâches jusqu'à l'exposition.
 
 ## Contexte et intention
 Donner une forme physique au rythme cardiaque : écouter, enregistrer, faire battre.
+
+## Images, vidéos et code
+Les images, vidéos et le code sont joints dans ce dossier.
